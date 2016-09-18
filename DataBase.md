@@ -15,8 +15,10 @@ CREATE TABLE book_info
  -- ユーザー
 CREATE TABLE users
 (id       INT UNSIGNED AUTO_INCREMEN COMMENT 'id',
- username VARCHAR(50)  NOT NULL COMMENT 'ユーザーネーム',
- password VARCHAR(255) NOT NULL COMMENT 'パスワード',
+ username VARCHAR(50)  NOT NULL     COMMENT 'ユーザーネーム',
+ password VARCHAR(255) NOT NULL     COMMENT 'パスワード',
+ created  DATETIME     DEFAULT NULL COMMENT '作成日',
+ modified DATETIME     DEFAULT NULL COMMENT '更新日',
  PRIMARY KEY (id)) COMMENT = 'ユーザー';
 
 -- 貸出
